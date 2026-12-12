@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon API Lab</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>Web Development Lab: Pokémon API</h1>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Input and Controls">
+      <div class="input-group">
+        <input
+          type="text"
+          id="pokemon-input"
+          placeholder="Enter Pokémon name or ID (e.g., pikachu or 25)"
+        />
+        <button id="load-single-btn" type="button">Load Pokémon</button>
+        <button id="load-list-btn" type="button">Load 20 Pokémon</button>
+      </div>
+      <div id="extra-controls" class="button-group"></div>
+    </section>
+
+    <div id="status-area" role="status" aria-live="polite"></div>
+
+    <section class="results" aria-label="Results Display">
+      <div id="single-result"></div>
+      <div id="table-result"></div>
+      <div id="cards-result" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
